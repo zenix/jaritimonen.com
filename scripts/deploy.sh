@@ -15,7 +15,7 @@ REGION="${AWS_REGION:-eu-west-1}"
 DISTRIBUTION_ID="${DISTRIBUTION_ID:-E2XIGNF9FG0N1J}"
 
 # Repo files that must not be published.
-EXCLUDES=(.gitignore .idea Makefile README.md scripts)
+EXCLUDES=(.gitignore .idea Makefile README.md scripts cv)
 
 DRY_RUN=()
 PRUNE=()
